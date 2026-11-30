@@ -1,99 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jérôme Desvaux — Développeur backend Python</title>
-<meta name="description" content="Développeur backend Python freelance : création d'API, aide informatique ponctuelle. Contactez-moi via le formulaire.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Jérôme Desvaux</title>
+<meta name="description" content="Contacter Jérôme Desvaux, développeur backend Python freelance.">
+<link rel="canonical" href="https://desvauxcloudcraft.com/contact/">
 <link rel="stylesheet" href="../style.css">
 <style>
-  :root {
-    --accent: #1F4E79;
-    --accent-light: #EAF1F8;
-    --text: #303030;
-    --muted: #6b6b6b;
-    --border: #d6e0ea;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: "Segoe UI", Calibri, Arial, sans-serif;
-    color: var(--text);
-    line-height: 1.6;
-    background: #fff;
-  }
-  header {
-    background: var(--accent);
-    color: #fff;
-    padding: 3rem 1.5rem 2.5rem;
-    text-align: center;
-  }
-  header h1 { margin: 0 0 .4rem; font-size: 2.2rem; letter-spacing: .5px; }
-  header p { margin: 0; opacity: .9; font-size: 1.05rem; }
-  main { max-width: 760px; margin: 0 auto; padding: 0 1.5rem 3rem; }
-  section { margin-top: 2.5rem; }
-  h2 {
-    color: var(--accent);
-    font-size: 1.3rem;
-    text-transform: uppercase;
-    letter-spacing: .6px;
-    border-bottom: 2px solid var(--accent);
-    padding-bottom: .3rem;
-  }
-  .services { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .card {
-    background: var(--accent-light);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1.1rem 1.2rem;
-  }
-  .card h3 { margin: 0 0 .4rem; color: var(--accent); font-size: 1.05rem; }
-  .card p { margin: 0; font-size: .95rem; color: var(--muted); }
-  form { display: grid; gap: .9rem; }
-  label { display: grid; gap: .3rem; font-weight: 600; font-size: .95rem; }
-  input, select, textarea {
+  .contact-form { display: grid; gap: 14px; padding-top: 8px; }
+  .contact-form label { display: grid; gap: 6px; font-weight: 500; }
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
     font: inherit;
-    font-weight: normal;
-    padding: .65rem .75rem;
-    border: 1px solid var(--border);
+    font-weight: 400;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
     border-radius: 6px;
-    background: #fff;
+    background: var(--card);
+    color: var(--fg);
   }
-  input:focus, select:focus, textarea:focus {
-    outline: 2px solid var(--accent);
-    border-color: transparent;
-  }
-  textarea { min-height: 130px; resize: vertical; }
-  button {
+  .contact-form textarea { min-height: 140px; resize: vertical; }
+  .contact-form input:focus,
+  .contact-form select:focus,
+  .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+  .contact-form button {
     justify-self: start;
     background: var(--accent);
-    color: #fff;
+    color: var(--bg);
     border: none;
-    padding: .75rem 1.6rem;
-    font: inherit;
-    font-weight: 600;
+    padding: 10px 22px;
+    font: 500 12px/1.4 "IBM Plex Mono", monospace;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
     border-radius: 6px;
     cursor: pointer;
   }
-  button:hover { opacity: .9; }
-  .hint { font-size: .85rem; color: var(--muted); margin: 0; }
-  .contact-line { font-size: 1rem; }
-  footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: .85rem;
-    padding: 2rem 1rem;
-    border-top: 1px solid var(--border);
-  }
-  @media (max-width: 600px) {
-    .services { grid-template-columns: 1fr; }
-    header h1 { font-size: 1.7rem; }
-  }
+  .contact-form button:hover { opacity: 0.9; }
+  .contact-form .hint { margin: 0; font-size: 13px; color: var(--muted); }
 </style>
 </head>
 <body>
 
 <div class="wrap">
+
   <nav class="topnav" aria-label="Navigation">
     <a href="../">Projets</a>
     <a href="https://github.com/AlastorZaul" target="_blank" rel="noopener">GitHub</a>
@@ -102,74 +53,63 @@
     <a href="../en/">English</a>
   </nav>
 
-<header>
-  <h1>Jérôme Desvaux</h1>
-  <p>Développeur backend Python — prestations freelance</p>
-</header>
-
-<main>
-
-  <section>
-    <h2>Présentation</h2>
-    <p>
-      Développeur backend Python avec plusieurs années d'expérience sur des projets d'API.
-      Je conçois, développe et maintiens des services fiables, documentés et faciles à faire évoluer.
+  <header class="intro">
+    <p class="eyebrow">Développeur backend Python — prestations freelance</p>
+    <h1>Jérôme Desvaux</h1>
+    <p class="lede">
+      Création d'API et aide informatique ponctuelle. Écrivez-moi via le formulaire ou directement par mail.
     </p>
-  </section>
+  </header>
 
-  <section>
-    <h2>Prestations</h2>
-    <div class="services">
-      <div class="card">
-        <h3>Développement d'API</h3>
-        <p>Conception et développement d'API avec FastAPI, Pydantic, SQLAlchemy et Alembic.</p>
+  <div class="projects">
+
+    <article class="project">
+      <h2>Prestations</h2>
+      <div class="stack-cards">
+        <p><strong>Développement d'API</strong> : conception et développement avec FastAPI, Pydantic, SQLAlchemy et Alembic.</p>
+        <p><strong>Aide informatique ponctuelle</strong> : nettoyage et organisation de fichiers, tri de messageries, dépannage ciblé.</p>
       </div>
-      <div class="card">
-        <h3>Aide informatique ponctuelle</h3>
-        <p>Nettoyage et organisation de fichiers, tri de messageries, dépannage ciblé.</p>
-      </div>
-    </div>
-  </section>
+    </article>
 
-  <section>
-    <h2>Contact</h2>
-    <p class="contact-line">
-      Par mail : <a href="mailto:jerome.desvaux@desvauxcloudcraft.com">jerome.desvaux@desvauxcloudcraft.com</a>
-    </p>
+    <article class="project">
+      <h2>Me contacter</h2>
+      <p class="lede">
+        Par mail : <a href="mailto:jerome.desvaux@desvauxcloudcraft.com">jerome.desvaux@desvauxcloudcraft.com</a>
+      </p>
 
-    <form action="https://formspree.io/f/xjywqrdw" method="POST">
-      <label>
-        Nom
-        <input type="text" name="name" required autocomplete="name">
-      </label>
-      <label>
-        Adresse e-mail
-        <input type="email" name="_replyto" required autocomplete="email">
-      </label>
-      <label>
-        Prestation concernée
-        <select name="prestation">
-          <option>Développement d'API</option>
-          <option>Aide informatique ponctuelle</option>
-          <option>Autre</option>
-        </select>
-      </label>
-      <label>
-        Message
-        <textarea name="message" required></textarea>
-      </label>
-      <!-- Anti-spam : champ caché que les robots remplissent -->
-      <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-      <button type="submit">Envoyer</button>
-      <p class="hint">Vos informations servent uniquement à répondre à votre demande.</p>
-    </form>
-  </section>
+      <form class="contact-form" action="https://formspree.io/f/xjywqrdw" method="POST">
+        <label>
+          Nom
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+        <label>
+          Adresse e-mail
+          <input type="email" name="_replyto" required autocomplete="email">
+        </label>
+        <label>
+          Prestation concernée
+          <select name="prestation">
+            <option>Développement d'API</option>
+            <option>Aide informatique ponctuelle</option>
+            <option>Autre</option>
+          </select>
+        </label>
+        <label>
+          Message
+          <textarea name="message" required></textarea>
+        </label>
+        <!-- Anti-spam : champ caché que les robots remplissent -->
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button type="submit">Envoyer</button>
+        <p class="hint">Vos informations servent uniquement à répondre à votre demande.</p>
+      </form>
+    </article>
 
-</main>
+  </div>
 
-<footer>
-  © Jérôme Desvaux — Micro-entreprise
-</footer>
+  <footer>
+    <p>© Jérôme Desvaux — Micro-entreprise</p>
+  </footer>
 
 </div>
 </body>
